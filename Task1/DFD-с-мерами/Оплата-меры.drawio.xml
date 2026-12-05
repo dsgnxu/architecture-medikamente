@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Task1-DFD-generator">
+  <diagram name="Level 2. Оплата (As-Is) + меры" id="bd246f5fc98c427a">
+    <mxGraphModel dx="1576" dy="759" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Оплата (As-Is) и предлагаемые меры защиты" vertex="1">
+          <mxGeometry height="28" width="420" x="40" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" value="Пациент" vertex="1">
+          <mxGeometry height="48" width="120" x="310" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" value="Кассир" vertex="1">
+          <mxGeometry height="50" width="120" x="40" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="5.1&#10;Принять платёж" vertex="1">
+          <mxGeometry height="60" width="150" x="295" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="5.2&#10;Пробить чек" vertex="1">
+          <mxGeometry height="60" width="150" x="575" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="5.3&lt;br&gt;Вручную внести&lt;br&gt;оплату в Excel" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#FFFFFF;strokeColor=#D93025;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" value="D6  ККМ" vertex="1">
+          <mxGeometry height="40" width="120" x="850" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#FFFFFF;strokeColor=#D93025;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" value="D5  Payments.xlsx (дубль)" vertex="1">
+          <mxGeometry height="40" width="185" x="295" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#FFFFFF;strokeColor=#D93025;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" value="D7  1С:Бухгалтерия" vertex="1">
+          <mxGeometry height="40" width="160" x="1210" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" source="3" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="5" value="Оплата">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="28" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="4" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="5" value="Данные платежа">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="5" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="6" value="Данные платежа">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="6" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=1;exitY=0.333333;entryX=0;entryY=0.25;" target="9" value="Данные для чека">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="9" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=0;exitY=0.75;entryX=1;entryY=0.666667;" target="6" value="Чек ККМ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" edge="1" parent="1" source="4" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="7" value="Данные платежа">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="48" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" source="7" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="10" value="Строка оплаты">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kkm_1c" edge="1" parent="1" source="9" target="11" value="Данные платежа и чека&lt;br&gt;TCP/IP (компонента OLE)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="6" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" target="3" value="Чек пациенту">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="94" />
+            </Array>
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="measures_title" parent="1" vertex="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Предлагаемые меры защиты">
+          <mxGeometry x="40" y="475" width="350" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_5_1" value="5.1 · Приём платежа&lt;br&gt;Пометить поля тегом PAYMENT; ограничить состав данных плательщика." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;spacingRight=14;spacingTop=5;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="40" y="510" width="400" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_5_2" value="5.2 · Выдача чека&lt;br&gt;Сверять сумму платежа с суммой чека; регистрировать расхождения." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;spacingRight=14;spacingTop=5;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="490" y="510" width="400" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_5_3" value="5.3 / D5 · Ручной дубль в Payments.xlsx&lt;br&gt;До отказа от дубля ограничить доступ к файлу. После сверки с 1С прекратить повторный ввод." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;spacingRight=14;spacingTop=5;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="40" y="594" width="400" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="note_kkm_1c" value="ККМ → 1С · Канал TCP/IP (компонента OLE)&lt;br&gt;Ограничить сетевой доступ к компоненте; сверять номера и суммы чеков с записями в 1С." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;spacingRight=14;spacingTop=5;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="940" y="510" width="400" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="note_s_D6" value="D6 · ККМ&lt;br&gt;Ограничить доступ кассовыми ролями; вести журнал кассовых операций." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;spacingRight=14;spacingTop=5;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="490" y="594" width="400" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="note_s_D7" value="D7 · 1С:Бухгалтерия&lt;br&gt;Разграничить доступ по ролям бухгалтерии; регистрировать изменения записей об оплате." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;spacingRight=14;spacingTop=5;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="940" y="594" width="400" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;dashed=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="692" width="520" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_title" value="Легенда (классификация данных)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="50" y="696" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_line_normal" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="54" y="726" as="sourcePoint" />
+            <mxPoint x="114" y="726" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_lbl_normal" value="Обычные / служебные данные" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="122" y="717" width="430" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_line_pii" value="" style="endArrow=classic;html=1;dashed=1;dashPattern=6 4;strokeColor=#1A73E8;strokeWidth=1.5;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="54" y="747" as="sourcePoint" />
+            <mxPoint x="114" y="747" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_lbl_pii" value="Персональные данные (ПДн)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#1A73E8;" parent="1" vertex="1">
+          <mxGeometry x="122" y="738" width="430" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_line_conf" value="" style="endArrow=classic;html=1;dashed=1;dashPattern=8 3 2 3;strokeColor=#D93025;strokeWidth=2;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="54" y="768" as="sourcePoint" />
+            <mxPoint x="114" y="768" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_lbl_conf" value="Конфиденциальные данные (врачебная тайна, финансы, коммерческие)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#D93025;" parent="1" vertex="1">
+          <mxGeometry x="122" y="759" width="430" height="18" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
