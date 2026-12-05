@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Task1-DFD-generator">
+  <diagram name="Level 2. Учёт результатов анализов (As-Is) + меры" id="caf79c02481f4464">
+    <mxGraphModel dx="1270" dy="612" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Level 2. Учёт результатов анализов (As-Is) + меры" vertex="1">
+          <mxGeometry height="28" width="420" x="40" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" value="Лаборатория" vertex="1">
+          <mxGeometry height="50" width="120" x="75" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" value="Ресепшен" vertex="1">
+          <mxGeometry height="50" width="120" x="75" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" value="Врач" vertex="1">
+          <mxGeometry height="50" width="120" x="950" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="4.1&#10;Получить бланк" vertex="1">
+          <mxGeometry height="70" width="150" x="60" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="4.2&#10;Сопоставить пациента" vertex="1">
+          <mxGeometry height="70" width="170" x="320" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="4.3&#10;Записать в реестр" vertex="1">
+          <mxGeometry height="70" width="160" x="650" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=11;arcSize=12;" value="4.4&#10;Положить в карту" vertex="1">
+          <mxGeometry height="70" width="150" x="935" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#FFFFFF;strokeColor=#1A73E8;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;dashed=1;dashPattern=6 4;strokeWidth=1.5;" value="D1  Patients.xlsx" vertex="1">
+          <mxGeometry height="36" width="200" x="305" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#FFFFFF;strokeColor=#D93025;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" value="D4  RegistryByDate.xlsx" vertex="1">
+          <mxGeometry height="36" width="200" x="630" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=1;right=0;top=1;bottom=1;fillColor=#FFFFFF;strokeColor=#D93025;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" value="D3  Файлы пациента" vertex="1">
+          <mxGeometry height="36" width="200" x="910" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="3" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="6" value="Результаты анализов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="6" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="3" value="Направление">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="6" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="7" value="Бланк">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="10" style="endArrow=classic;html=1;fontSize=10;strokeColor=#1A73E8;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#1A73E8;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=6 4;strokeWidth=1.5;" target="7" value="Карточка пациента">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" edge="1" parent="1" source="7" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="8" value="Сопоставленный бланк">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" source="8" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="11" value="Строка реестра">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" edge="1" parent="1" source="11" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="8" value="Строка реестра">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="8" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="9" value="Копия бланка">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="9" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="12" value="Медкарта">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="12" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="9" value="Медкарта">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="9" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="5" value="Результаты анализов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" source="4" style="endArrow=classic;html=1;fontSize=10;strokeColor=#D93025;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#D93025;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=8 3 2 3;strokeWidth=2;" target="6" value="Бланк">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_4_1" value="Меры:&amp;#xa;• Apache NiFi + API&amp;#xa;• TLS&amp;#xa;• Atlas: MEDICAL_SECRET&amp;#xa;• сокрытие лишних ПДн" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="50" y="278" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_4_2" value="Меры:&amp;#xa;• patient_id / псевдоним&amp;#xa;• NiFi маскирует ФИО&amp;#xa;• Atlas lineage" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="310" y="278" width="210" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_4_3" value="Меры:&amp;#xa;• только NiFi (без ручных копий)&amp;#xa;• ACL на реестр&amp;#xa;• provenance → Atlas" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="640" y="278" width="200" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="note_p_4_4" value="Меры:&amp;#xa;• одна копия в карте&amp;#xa;• шифрование&amp;#xa;• ABAC свой пациент" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="925" y="278" width="200" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="note_s_D1" value="D1:&amp;#xa;• Atlas: PII&amp;#xa;• ACL" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="517" y="386" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="note_s_D4" value="D4:&amp;#xa;• Atlas: MEDICAL_SECRET&amp;#xa;• ACL / аудит" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="842" y="390" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="note_s_D3" value="D3:&amp;#xa;• Atlas: MEDICAL_SECRET&amp;#xa;• шифрование" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;size=14;align=left;spacingLeft=8;fontSize=10;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="1122" y="390" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;dashed=0;" parent="1" vertex="1">
+          <mxGeometry x="40" y="492" width="520" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_title" value="Легенда (классификация данных)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="50" y="496" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_line_normal" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="54" y="526" as="sourcePoint" />
+            <mxPoint x="114" y="526" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_lbl_normal" value="Обычные / служебные данные" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="122" y="517" width="430" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_line_pii" value="" style="endArrow=classic;html=1;dashed=1;dashPattern=6 4;strokeColor=#1A73E8;strokeWidth=1.5;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="54" y="547" as="sourcePoint" />
+            <mxPoint x="114" y="547" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_lbl_pii" value="Персональные данные (ПДн)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#1A73E8;" parent="1" vertex="1">
+          <mxGeometry x="122" y="538" width="430" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_line_conf" value="" style="endArrow=classic;html=1;dashed=1;dashPattern=8 3 2 3;strokeColor=#D93025;strokeWidth=2;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="54" y="568" as="sourcePoint" />
+            <mxPoint x="114" y="568" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_lbl_conf" value="Конфиденциальные данные (врачебная тайна, финансы, коммерческие)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontColor=#D93025;" parent="1" vertex="1">
+          <mxGeometry x="122" y="559" width="430" height="18" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
